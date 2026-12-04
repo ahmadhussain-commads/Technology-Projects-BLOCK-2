@@ -13,3 +13,4 @@
 ```
 images/ip-config-pc0.png
 ```
+blob:null/9106327f-b573-405c-b942-3049e40e8a78
