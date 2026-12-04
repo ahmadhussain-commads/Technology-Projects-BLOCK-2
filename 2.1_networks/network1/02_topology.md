@@ -17,4 +17,4 @@ Insert your topology screenshot (saved inside `images/`).
 ```
 images/topology.png
 ```
-<img width="654" height="468" alt="images ahmad" src="https://github.com/user-attachments/assets/22928962-29ce-4e42-a4fa-37bf5610abdb" />
+
