@@ -13,4 +13,5 @@
 ```
 images/ip-config-pc0.png
 ```
-blob:null/9106327f-b573-405c-b942-3049e40e8a78
+<img width="1200" height="896" alt="Gemini_Generated_Image_ic46t3ic46t3ic46" src="https://github.com/user-attachments/assets/be0518db-c407-469b-8b7c-4a0872c48096" />
+
